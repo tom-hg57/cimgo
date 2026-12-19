@@ -16,7 +16,7 @@ type DiagramObject struct {
 	DiagramObjectStyle *struct {
 		MRID string `xml:"resource,attr"`
 	} `xml:"DiagramObject.DiagramObjectStyle,omitempty"`
-	IdentifiedObject *struct {
+	IdentifiedObject_ *struct {
 		MRID string `xml:"resource,attr"`
 	} `xml:"DiagramObject.IdentifiedObject,omitempty"`
 	DrawingOrder int `xml:"DiagramObject.drawingOrder,omitempty"`
