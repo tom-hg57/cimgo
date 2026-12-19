@@ -1,6 +1,3 @@
 .vscode/*
-tests/
-encoding/cimgostructs
-proto
 *.log
 *.out.xml
