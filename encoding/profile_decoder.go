@@ -8,24 +8,6 @@ import (
 	"strings"
 )
 
-type CIMProfile struct {
-	ModelId          string `xml:"rdf:about,attr"`
-	ModelDependentOn *struct {
-		MRID string `xml:"resource,attr"`
-	} `xml:"Model.DependentOn,omitempty"`
-	ModelCreated              string `xml:"Model.created"`
-	ModelDescription          string `xml:"Model.description"`
-	ModelModelingAuthoritySet string `xml:"Model.modelingAuthoritySet"`
-	ModelProfile              string `xml:"Model.profile"`
-	ModelScenarioTime         string `xml:"Model.scenarioTime"`
-	ModelVersion              int    `xml:"Model.version"`
-}
-
-type CIMDataset struct {
-	Profiles []*CIMProfile
-	Elements cimgostructs.CIMElementList
-}
-
 func DecodeProfile(r io.Reader, cimData *cimgostructs.CIMElementList) (*cimgostructs.CIMElementList, error) {
 	if cimData == nil {
 		cimData = cimgostructs.NewCIMElementList()
